@@ -1,0 +1,10 @@
+# Echte financiële gegevens horen nooit in git
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*backup*.json
+*back-up*.json
+
+# Instellingen van het programmeergereedschap
+.claude/

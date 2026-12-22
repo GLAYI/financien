@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <!-- Beveiliging: de browser mag alleen bestanden van deze app zelf laden, niets van internet. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <!-- Voorkomt dat Safari bedragen aanziet voor telefoonnummers. -->
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#f3f6f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1213" media="(prefers-color-scheme: dark)">
+  <!-- Voor "Zet op beginscherm" op de iPhone. -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Financiën">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="iconen/icoon-180.png">
+  <link rel="icon" href="iconen/icoon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>Financiën</title>
+  <link rel="stylesheet" href="stijl.css">
+  <script src="vendor/xlsx.full.min.js" defer></script>
+  <script src="js/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <h1 id="titel">Financiën</h1>
+    <a href="#instellingen" data-scherm="instellingen" class="rond" aria-label="Instellingen"></a>
+  </header>
+  <main id="inhoud"></main>
+  <p id="melding" role="status" hidden></p>
+  <nav aria-label="Hoofdmenu">
+    <a href="#overzicht" data-scherm="overzicht">Overzicht</a>
+    <a href="#uitgaven" data-scherm="uitgaven">Uitgaven</a>
+    <a href="#regelingen" data-scherm="regelingen">Regelingen</a>
+    <a href="#vooruitzicht" data-scherm="vooruitzicht">Vooruitzicht</a>
+  </nav>
+</body>
+</html>
